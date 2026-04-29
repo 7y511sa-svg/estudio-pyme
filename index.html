@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudio PyME — Gestión y automatización para pymes reales</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="nav" role="navigation">
+    <div class="nav__inner">
+      <a href="#" class="logo" aria-label="Estudio PyME — inicio">Estudio<span>PyME</span></a>
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__links" id="navLinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#quien-soy">Quién soy</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="nav__btn">Diagnóstico sin costo →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introducción">
+    <div class="hero__left">
+      <span class="eyebrow">Gestión digital para pymes reales</span>
+      <h1>Conocemos tu negocio porque <em>fuimos</em> tu negocio</h1>
+      <p class="hero__sub">Más de 15 años gestionando y dirigiendo pymes en la Provincia de Buenos Aires. No venimos del mundo de la tecnología — venimos del mundo de los negocios.</p>
+      <div class="hero__card">
+        <div class="hero__card-name">Carlos Bessolo</div>
+        <div class="hero__card-role">Lic. en Economía · UNLP</div>
+        <div class="hero__card-detail">Fundador y director de pymes reales · 15+ años en el sector · Provincia de Buenos Aires</div>
+      </div>
+      <a href="#contacto" class="btn btn--dark">Diagnóstico sin costo →</a>
+    </div>
+    <div class="hero__right" aria-label="Problemas comunes en pymes">
+      <span class="eyebrow eyebrow--light">¿Te identificás con alguno de estos?</span>
+      <ul class="pains">
+        <li class="pain">
+          <span class="pain__n">01</span>
+          <span class="pain__t">Manejás el stock en un cuaderno o en una planilla de Excel desactualizada</span>
+        </li>
+        <li class="pain">
+          <span class="pain__n">02</span>
+          <span class="pain__t">No sabés exactamente cuánto ganás por producto</span>
+        </li>
+        <li class="pain">
+          <span class="pain__n">03</span>
+          <span class="pain__t">Te enterás de los problemas cuando ya es tarde</span>
+        </li>
+        <li class="pain">
+          <span class="pain__n">04</span>
+          <span class="pain__t">El negocio se para si falta la persona que sabe cómo funciona todo</span>
+        </li>
+        <li class="pain">
+          <span class="pain__n">05</span>
+          <span class="pain__t">Perdés horas por semana en tareas que se podrían automatizar</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FRANJA VERDE -->
+  <div class="stripe" role="complementary" aria-label="Credenciales">
+    <div class="stripe__item">
+      <strong>15+</strong>
+      <span>años trabajando en pymes reales</span>
+    </div>
+    <div class="stripe__sep" aria-hidden="true"></div>
+    <div class="stripe__item">
+      <strong>100%</strong>
+      <span>foco en pymes de Buenos Aires</span>
+    </div>
+    <div class="stripe__sep" aria-hidden="true"></div>
+    <div class="stripe__item">
+      <strong>0</strong>
+      <span>tecnicismos ni vueltas innecesarias</span>
+    </div>
+  </div>
+
+  <!-- QUIÉN SOY -->
+  <section class="about" id="quien-soy">
+    <div class="about__left">
+      <blockquote>
+        "No venimos del mundo de la tecnología.<br>Venimos del mundo de los negocios."
+      </blockquote>
+      <cite>— Carlos Bessolo, fundador de Estudio PyME</cite>
+    </div>
+    <div class="about__right">
+      <span class="eyebrow">Quién soy</span>
+      <h2>Experiencia real,<br>soluciones <em>concretas</em></h2>
+      <p>Soy Carlos Bessolo, Licenciado en Economía (UNLP). Durante más de 15 años trabajé gestionando y dirigiendo pymes en la Provincia de Buenos Aires — no como consultor externo, sino desde adentro: fundando, operando y resolviendo los problemas del día a día.</p>
+      <p>Sé lo que es no dormir pensando en el stock. Sé lo que es perder una venta por no tener la información a tiempo. Sé lo que es tomar decisiones a ciegas porque los números están dispersos en cinco lugares distintos.</p>
+      <p>Hoy esa experiencia se convierte en sistemas concretos, simples y adaptados a la realidad de cada negocio. Sin prometer magia, sin tecnicismos, sin que tengas que aprender a programar.</p>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="services__intro">
+      <span class="eyebrow">Lo que hacemos</span>
+      <h2>Tres servicios,<br>un solo <em>objetivo</em></h2>
+      <p>Que tu negocio funcione mejor y vos tengas más tiempo para tomar decisiones.</p>
+    </div>
+    <div class="services__grid">
+
+      <article class="svc">
+        <div class="svc__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect x="1" y="1" width="11" height="11" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="16" y="1" width="11" height="11" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="1" y="16" width="11" height="11" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="16" y="16" width="11" height="11" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="svc__num">01</div>
+        <h3>Sistema de gestión integral</h3>
+        <p>Control de stock en tiempo real, remitos digitales, seguimiento de clientes y proveedores. Un sistema simple, sin necesidad de conocimientos técnicos.</p>
+      </article>
+
+      <article class="svc">
+        <div class="svc__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 3C7.925 3 3 7.925 3 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M14 25C20.075 25 25 20.075 25 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <polyline points="3,10 3,3 10,3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <polyline points="25,18 25,25 18,25" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="svc__num">02</div>
+        <h3>Automatización de procesos</h3>
+        <p>Eliminamos las tareas repetitivas que consumen tiempo sin agregar valor. Alertas automáticas, reportes periódicos, flujos que funcionan solos.</p>
+      </article>
+
+      <article class="svc">
+        <div class="svc__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <line x1="1" y1="26" x2="27" y2="26" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <rect x="3" y="15" width="5" height="11" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="11.5" y="8" width="5" height="18" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="20" y="11" width="5" height="15" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="svc__num">03</div>
+        <h3>Tablero de control del negocio</h3>
+        <p>Los números que importan, en un solo lugar, actualizados en tiempo real. Ventas, márgenes, stock, deudores. La información para tomar decisiones.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CASO REAL -->
+  <section class="case" id="caso">
+    <div class="case__story">
+      <span class="eyebrow">Caso real</span>
+      <h2>Un corralón que dejó el papel<br>y <em>ganó tiempo</em></h2>
+      <p>Un corralón de materiales de construcción manejaba su stock con papel y lápiz. Cada entrada de mercadería, cada venta: anotada a mano. El resultado era predecible: nadie sabía si lo escrito coincidía con lo que había en el depósito.</p>
+      <p>Compraban materiales que ya tenían. Perdían ventas por desconocer el stock real. Los remitos tardaban el doble de lo necesario en armarse.</p>
+      <p>Implementamos un sistema de gestión simple: remitos digitales, stock en tiempo real, alertas automáticas cuando un producto baja del mínimo configurado.</p>
+    </div>
+    <div class="case__results">
+      <span class="eyebrow">Los resultados</span>
+      <div class="case__result-list">
+        <div class="case__result">
+          <div class="case__result-label">Primera semana</div>
+          <p>Encontraron diferencias de stock que no sabían que existían</p>
+        </div>
+        <div class="case__result">
+          <div class="case__result-big">−50%</div>
+          <p>Reducción en el tiempo de armado de remitos</p>
+        </div>
+        <div class="case__result">
+          <div class="case__result-big">0</div>
+          <p>Conocimientos técnicos necesarios para operar el sistema</p>
+        </div>
+      </div>
+      <blockquote class="case__quote">"No fue magia. Fue organización."</blockquote>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process" id="proceso">
+    <div class="process__intro">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2>Un proceso <em>simple</em>,<br>sin sorpresas</h2>
+    </div>
+    <div class="process__steps">
+
+      <div class="step">
+        <div class="step__n">01</div>
+        <h3>Diagnóstico sin costo</h3>
+        <p>Una llamada de 20 minutos donde nos contás cómo funciona tu negocio hoy. Sin compromiso, sin venderte nada.</p>
+        <span class="step__tag">Gratis</span>
+      </div>
+
+      <div class="step">
+        <div class="step__n">02</div>
+        <h3>Propuesta a medida</h3>
+        <p>En 48 horas recibís un resumen de lo que haríamos, los tiempos y el costo. Sin letra chica ni costos ocultos.</p>
+      </div>
+
+      <div class="step">
+        <div class="step__n">03</div>
+        <h3>Implementación acompañada</h3>
+        <p>Trabajamos juntos durante la implementación. No desaparecemos después de entregar el sistema.</p>
+      </div>
+
+      <div class="step">
+        <div class="step__n">04</div>
+        <h3>Soporte continuo</h3>
+        <p>Seguimos disponibles una vez que el sistema está en marcha. Tu negocio cambia, el sistema se adapta.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta" id="contacto">
+    <div class="cta__inner">
+      <span class="eyebrow eyebrow--light">Empezá hoy</span>
+      <h2>La primera consulta es<br><em>sin costo y sin compromiso</em></h2>
+      <p>Nos contás cómo trabajás hoy y te decimos honestamente si podemos ayudarte y cómo.</p>
+      <!-- Reemplazá XXXXXXXXXXX con el número de WhatsApp (sin el +) -->
+      <a href="https://wa.me/5492214775020" class="btn btn--white" target="_blank" rel="noopener noreferrer">
+        Escribinos por WhatsApp →
+      </a>
+      <p class="cta__note">Respuesta en menos de 2 horas · Provincia de Buenos Aires</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">Estudio<span>PyME</span></a>
+        <p>Automatizamos tu gestión,<br>vos enfocate en crecer</p>
+      </div>
+      <nav class="footer__links" aria-label="Redes sociales">
+        <!-- Reemplazá los links con los definitivos -->
+        <a href="https://wa.me/5492214775020" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/estudiopyme" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/estudiopyme" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="footer__copy">Estudio PyME · Carlos Bessolo · 2026</div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('navBurger');
+    const links = document.getElementById('navLinks');
+    burger.addEventListener('click', function () {
+      const open = links.classList.toggle('is-open');
+      burger.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        links.classList.remove('is-open');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
